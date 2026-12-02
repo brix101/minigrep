@@ -1,0 +1,6 @@
+Rust is a systems programming language.
+rust is also what grows on old iron.
+RUST IN CAPITALS
+Trust the compiler.
+The word frustrate contains rust too.
+Nothing to see on this line.

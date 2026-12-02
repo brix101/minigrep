@@ -11,6 +11,19 @@ cargo run -- to poem.txt > output.txt     # results to a file, errors still on s
 
 Everything after `--` goes to the program instead of to Cargo.
 
+## Test files
+
+| File | Try | What it checks |
+| --- | --- | --- |
+| `poem.txt` | `to`, `nobody`, `frog` | The Book's example (Emily Dickinson, public domain) |
+| `samples/case.txt` | `rust` | Case: `Rust`, `rust`, `RUST`, and `rust` inside `Trust`/`frustrate`. Compare with `IGNORE_CASE=1` (milestone 5) |
+| `samples/log.txt` | `ERROR`, `email`, `info` | A realistic use: finding lines in a log |
+| `samples/unicode.txt` | `café`, `🦀`, `straße` | Non-English letters; `IGNORE_CASE=1` with `CAFÉ` |
+| `samples/whitespace.txt` | `spaces`, `tab`, `newline` | Tabs, empty lines, and a last line with no newline |
+| `samples/empty.txt` | anything | An empty file: no output, no crash |
+| `nope.txt` (doesn't exist) | anything | The error message (milestones 3 and 6) |
+| `samples/big.txt` | `needle` | 200,000 lines, 4 matches. Not committed: run `./samples/make-big.sh` first, then `time cargo run --release -- needle samples/big.txt` |
+
 ## Milestones
 
 One per section of the chapter. Commit after each.

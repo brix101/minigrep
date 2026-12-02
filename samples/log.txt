@@ -1,0 +1,8 @@
+2026-12-01 09:00:01 INFO  server started on port 8080
+2026-12-01 09:00:05 INFO  connected to database
+2026-12-01 09:12:44 WARN  slow query took 1200ms
+2026-12-01 09:15:02 ERROR failed to send email: connection refused
+2026-12-01 09:15:03 INFO  retrying email in 30s
+2026-12-01 09:15:33 ERROR failed to send email: timeout
+2026-12-01 09:20:00 info  lowercase level from an old library
+2026-12-01 10:00:00 INFO  shutting down

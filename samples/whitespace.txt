@@ -1,0 +1,6 @@
+  leading spaces
+trailing spaces   
+	a line with a tab
+
+the line above is empty
+last line has no newline
